@@ -1,738 +1,259 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="CV de Marcelo Vianna Pacheco — Educador Físico Offshore, Instrutor de Qualidade de Vida, Wellness Offshore e Técnico de Esporte e Lazer. Curriculum Vitae bilíngue (Português/Inglês).">
-<meta name="author" content="Marcelo Vianna Pacheco">
-<title>Marcelo Vianna Pacheco | CV</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<title>Marcelo Vianna Pacheco — Almoxarife Offshore | Educador Físico Offshore</title>
+<meta name="description" content="Marcelo Vianna Pacheco, Almoxarife Offshore e Educador Físico Offshore com 8 anos de experiência em FPSOs, PLSVs, sondas e flotéis. SAP R/3, SAP MM, AMOS Suite, ergonomia e SMS/HSE. Inglês fluente, disponibilidade imediata nacional e internacional. CBSP e T-HUET válidos até 2031.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Marcelo Vianna Pacheco — Almoxarife Offshore | Educador Físico Offshore">
+<meta property="og:description" content="8 anos offshore em FPSOs, PLSVs, sondas e flotéis. Materiais & Logística + Educação Física, Ergonomia & SMS/HSE. Inglês fluente e disponibilidade imediata.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Marcelo Vianna Pacheco","jobTitle":["Almoxarife Offshore","Educador Físico Offshore","Offshore Storekeeper","Offshore Physical Education Instructor"],"email":"mailto:marcelovianna2010@gmail.com","telephone":"+55 22 99877-5857","url":"https://www.linkedin.com/in/marceloviannaoffshorestorekeeper/","sameAs":["https://www.linkedin.com/in/marceloviannaoffshorestorekeeper/"],"address":{"@type":"PostalAddress","addressLocality":"Iguaba Grande","addressRegion":"RJ","addressCountry":"BR"},"knowsLanguage":["pt-BR","en","es"]}
+</script>
 <style>
-:root {
-  --bg: #eef2f7;
-  --bg-grad-1: #e8eef7;
-  --bg-grad-2: #f5f7fa;
-  --card: #ffffff;
-  --heading: #0b1f3a;
-  --text: #334155;
-  --muted: #5b6b7f;
-  --accent: #0a66c2;
-  --accent-dark: #0b2a4f;
-  --border: #dfe6ee;
-  --chip-bg: #f1f4f8;
-  --chip: #e3e9f0;
-  --linkedin: #0a66c2;
-  --linkedin-dark: #084a8f;
-  --whatsapp: #25d366;
-  --whatsapp-dark: #1da851;
-  --shadow: 0 10px 30px rgba(11, 31, 58, 0.07), 0 1px 3px rgba(11, 31, 58, 0.06);
-  --radius: 18px;
-  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, 'Helvetica Neue', sans-serif;
-}
-
-[data-theme="dark"] {
-  --bg: #0d1526;
-  --bg-grad-1: #0d1526;
-  --bg-grad-2: #0d1526;
-  --card: #16213a;
-  --heading: #f2f6fc;
-  --text: #c7d3e2;
-  --muted: #94a5ba;
-  --accent: #4da3e0;
-  --accent-dark: #1b2a44;
-  --border: #2a3a54;
-  --chip-bg: #1d2b44;
-  --chip: #33445f;
-  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: var(--font);
-  background: linear-gradient(160deg, var(--bg-grad-1), var(--bg-grad-2)) fixed;
-  color: var(--text);
-  line-height: 1.7;
-  font-size: 16px;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  transition: background-color 0.3s, color 0.3s;
-}
-
-/* ===== Layout ===== */
-.container { max-width: 980px; margin: 0 auto; padding: 24px 16px 60px; }
-
-.card {
-  background: var(--card);
-  padding: 56px;
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  border: 1px solid var(--border);
-  transition: background-color 0.3s, border-color 0.3s;
-}
-
-/* ===== Top Controls ===== */
-.top-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 34px;
-  flex-wrap: wrap;
-}
-.controls { display: flex; gap: 8px; flex-wrap: wrap; }
-.toggle {
-  background: var(--chip-bg);
-  color: var(--text);
-  border: 1px solid var(--border);
-  padding: 8px 16px;
-  border-radius: 999px;
-  cursor: pointer;
-  font-family: inherit;
-  font-size: 0.85rem;
-  font-weight: 600;
-  transition: all 0.2s ease;
-}
-.toggle:hover { border-color: var(--accent); color: var(--accent); }
-.toggle.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-.toggle.icon { display: inline-flex; align-items: center; gap: 6px; }
-
-/* ===== Profile Header ===== */
-.profile {
-  text-align: center;
-  padding-bottom: 34px;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 38px;
-}
-.avatar-wrap {
-  width: 138px; height: 138px;
-  margin: 0 auto 22px;
-  border-radius: 50%;
-  padding: 6px;
-  background: linear-gradient(135deg, var(--accent), #4da3e8);
-}
-.avatar-wrap img {
-  width: 100%; height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  display: block;
-  background: var(--chip-bg);
-}
-h1 {
-  font-size: clamp(1.7rem, 4.5vw, 2.5rem);
-  color: var(--heading);
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  line-height: 1.15;
-}
-.profile .subtitle {
-  font-size: clamp(1rem, 2.5vw, 1.2rem);
-  color: var(--accent);
-  font-weight: 600;
-  margin: 10px auto 14px;
-  max-width: 34ch;
-  line-height: 1.45;
-}
-.contact-line {
-  display: inline-flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 18px;
-  font-size: 0.95rem;
-  color: var(--muted);
-  margin-top: 6px;
-}
-.contact-line i { color: var(--accent); margin-right: 6px; }
-
-/* ===== Action Buttons ===== */
-.actions {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 22px;
-  flex-wrap: wrap;
-}
-.social-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 11px 22px;
-  border-radius: 999px;
-  font-weight: 600;
-  font-size: 0.94rem;
-  text-decoration: none;
-  transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
-  border: 1px solid transparent;
-}
-.social-btn:hover { transform: translateY(-2px); }
-.btn-linkedin { background: var(--linkedin); color: #fff; box-shadow: 0 4px 12px rgba(10, 102, 194, 0.28); }
-.btn-linkedin:hover { background: var(--linkedin-dark); }
-.btn-whatsapp { background: var(--whatsapp); color: #fff; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.28); }
-.btn-whatsapp:hover { background: var(--whatsapp-dark); }
-.btn-pdf { background: var(--heading); color: #fff; box-shadow: 0 4px 12px rgba(11, 31, 58, 0.22); }
-[data-theme="dark"] .btn-pdf { background: #2a3a54; }
-.btn-pdf:hover { background: var(--accent); }
-/* ===== Sections ===== */
-.sec-title {
-  font-size: 1.05rem;
-  color: var(--accent);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 40px 0 20px;
-  padding-top: 26px;
-  border-top: 1px solid var(--border);
-}
-.sec-title::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--border);
-}
-.sec-icon { font-size: 1.15rem; }
-
-h3 { color: var(--heading); font-size: 1.08rem; font-weight: 700; }
-
-.section-body { font-size: 0.98rem; }
-.section-body p { margin-bottom: 6px; }
-
-/* ===== Experience ===== */
-.item {
-  margin-bottom: 28px;
-  padding-left: 20px;
-  border-left: 3px solid var(--border);
-  position: relative;
-}
-.item::before {
-  content: "";
-  position: absolute;
-  left: -6px; top: 6px;
-  width: 9px; height: 9px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-.job-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 14px;
-  margin-bottom: 6px;
-  flex-wrap: wrap;
-}
-.period {
-  font-size: 0.85rem;
-  font-weight: 600;
-  white-space: nowrap;
-  background: var(--accent-dark);
-  color: #fff;
-  padding: 3px 12px;
-  border-radius: 999px;
-}
-.item p { color: var(--text); margin-top: 4px; }
-
-/* ===== Skills / Chips ===== */
-.chips { display: flex; flex-wrap: wrap; gap: 10px; }
-.chip {
-  background: var(--chip-bg);
-  border: 1px solid var(--border);
-  color: var(--text);
-  padding: 8px 16px;
-  border-radius: 999px;
-  font-size: 0.86rem;
-  font-weight: 500;
-  transition: all 0.2s ease;
-}
-.chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
-
-/* ===== Entry lists (education, courses) ===== */
-.entry-list { display: flex; flex-direction: column; gap: 14px; }
-.entry { display: flex; gap: 14px; align-items: flex-start; }
-.entry-marker { color: var(--accent); margin-top: 2px; flex-shrink: 0; font-size: 1rem; }
-.entry strong { color: var(--heading); }
-.entry .sub { color: var(--muted); font-size: 0.9rem; }
-
-/* ===== Languages ===== */
-.lang-list { display: flex; flex-wrap: wrap; gap: 12px; }
-.lang-item {
-  flex: 1 1 200px;
-  background: var(--chip-bg);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.lang-item .name { font-weight: 600; color: var(--heading); }
-.lang-item .level { font-size: 0.8rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
-
-/* ===== Project ===== */
-.project-card {
-  background: var(--chip-bg);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 16px 20px;
-}
-.project-card a { color: var(--accent); font-weight: 600; text-decoration: none; }
-.project-card a:hover { text-decoration: underline; }
-
-/* ===== Footer ===== */
-.footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-  padding-top: 30px;
-  margin-top: 10px;
-}
-
-/* ===== Responsive ===== */
-@media (max-width: 640px) {
-  .container { padding: 14px 10px 40px; }
-  .card { padding: 28px 18px; border-radius: 14px; }
-  .job-header { flex-direction: column; align-items: flex-start; gap: 6px; }
-  .period { white-space: normal; }
-  .contact-line { gap: 6px 12px; font-size: 0.88rem; }
-  .sec-title { font-size: 0.98rem; }
-  .item { padding-left: 14px; }
-  .actions { gap: 8px; }
-  .social-btn { padding: 10px 16px; font-size: 0.88rem; }
-}
-
-@media (min-width: 641px) and (max-width: 900px) {
-  .container { padding: 20px 18px 50px; }
-  .card { padding: 40px 32px; }
-}
+:root{--bg:#071018;--bg2:#0b1a26;--card:#0e2233;--card2:#102a40;--line:#1d3d56;--txt:#eaf4fb;--mut:#a9c2d4;--acc:#22c3ee;--acc2:#2dd4bf;--gold:#f5c451;--rad:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:clamp(1rem,.95rem + .25vw,1.125rem);overflow-x:hidden;background:radial-gradient(1100px 520px at 85% -10%,rgba(34,195,238,.22),transparent 60%),radial-gradient(900px 500px at -10% 20%,rgba(45,212,191,.14),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2) 45%,var(--bg));color:var(--txt);line-height:1.6}
+img,svg,video{max-width:100%;height:auto}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+header.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:rgba(7,16,24,.82);border-bottom:1px solid var(--line)}
+.topin{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+.mono{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;letter-spacing:.5px;color:#04222e;background:conic-gradient(from 210deg,var(--acc),var(--acc2),var(--gold),var(--acc));box-shadow:0 0 0 3px rgba(34,195,238,.25)}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap;font-size:.95rem}
+nav a{color:var(--mut);display:inline-flex;align-items:center;min-height:48px}nav a:hover{color:var(--txt);text-decoration:none}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;color:var(--mut);border:0;padding:8px 14px;min-height:48px;min-width:56px;cursor:pointer;font-weight:700;font-size:.9rem}
+.lang button[aria-pressed="true"]{background:var(--acc);color:#04222e}
+.hero{padding:56px 0 30px;display:grid;grid-template-columns:1.5fr .9fr;gap:28px;align-items:center}
+.eyebrow{color:var(--acc2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin:10px 0}
+.role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--acc);font-weight:700}
+.lead{color:var(--mut);margin-top:14px;max-width:62ch}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.badge{border:1px solid var(--line);background:rgba(14,34,51,.75);padding:6px 12px;border-radius:999px;font-size:.88rem;color:var(--txt)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 18px;border-radius:12px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--txt);overflow-wrap:anywhere}
+.btn:hover{text-decoration:none;border-color:var(--acc)}
+.btn.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#04222e;border:0}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.metric{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--rad);padding:20px}
+.metric b{display:block;font-size:1.9rem;color:var(--acc);line-height:1.1}
+.metric span{color:var(--mut);font-size:.92rem}
+section{margin-top:48px}
+h2{font-size:1.65rem;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:20px;max-width:75ch}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--rad);padding:24px}
+.card h3{font-size:1.2rem;margin-bottom:8px;color:var(--acc)}
+.card p{color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{background:rgba(34,195,238,.12);border:1px solid rgba(34,195,238,.35);color:var(--txt);padding:4px 10px;border-radius:999px;font-size:.85rem}
+.high{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.high .num{font-size:2rem;font-weight:800;color:var(--gold)}
+.timeline{position:relative;margin-left:10px;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;padding:0 0 26px}
+.job::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(34,195,238,.18)}
+.job .when{color:var(--acc2);font-weight:700;font-size:.9rem}
+.job h3{font-size:1.08rem;margin:2px 0}
+.job p{color:var(--mut);max-width:78ch}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.item b{display:block}.item span{color:var(--mut);font-size:.93rem}
+.downloads{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-height:76px;color:var(--txt);display:block;overflow-wrap:anywhere}
+.dl:hover{border-color:var(--acc);text-decoration:none}
+.dl b{display:block;color:var(--acc)}.dl span{color:var(--mut);font-size:.9rem}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:24px;color:var(--mut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--gold);color:#000;padding:8px 12px;z-index:50}
+/* Desktop ≥1280px */
+@media(min-width:1280px){.wrap,.topin{max-width:1160px}.hero{grid-template-columns:1.55fr .95fr;gap:36px}.downloads{grid-template-columns:repeat(4,1fr)}.high{grid-template-columns:repeat(3,1fr)}}
+/* Tablet 768–1024px (e faixa intermediária) */
+@media(min-width:641px) and (max-width:1024px){.wrap{padding:0 24px 56px}.hero{grid-template-columns:1fr;gap:24px;padding-top:40px}.metrics{grid-template-columns:repeat(4,1fr)}.grid2,.list{grid-template-columns:1fr 1fr}.high{grid-template-columns:1fr 1fr}.high .card:last-child{grid-column:1/-1}.downloads{grid-template-columns:1fr 1fr}nav{gap:10px;font-size:.9rem}}
+@media(max-width:900px){nav{display:none}.brand{margin-right:auto}}
+/* Mobile ~360–430px e telas estreitas */
+@media(max-width:640px){.wrap{padding:0 16px 48px}.topin{padding:10px 16px;gap:10px}.brand{font-size:.95rem}.mono{width:40px;height:40px}.hero{grid-template-columns:1fr;gap:22px;padding:34px 0 22px}.metrics{grid-template-columns:1fr 1fr;gap:10px}.metric{padding:16px}.metric b{font-size:clamp(1.45rem,7vw,1.9rem)}.grid2,.list,.high{grid-template-columns:1fr}.downloads{grid-template-columns:1fr}.cta{flex-direction:column}.cta .btn{width:100%}section{margin-top:38px}h2{font-size:clamp(1.35rem,6vw,1.65rem)}.card{padding:20px}.timeline{margin-left:4px;padding-left:24px}.job::before{left:-33px}footer{flex-direction:column}}
+@media(max-width:380px){.metrics{grid-template-columns:1fr}.badges{gap:8px}.badge{font-size:.83rem}}
+@media print{header.top,.cta,.downloads,footer .noprint{display:none!important}body{background:#fff;color:#111}.card,.metric,.item{background:#fff;border-color:#bbb}.lead,.sub,.card p,.job p,.item span,.metric span{color:#333}h1,h2,.job h3{color:#111}.role,.card h3,.metric b{color:#075985}a{color:#075985}.wrap{padding-bottom:0}section{margin-top:26px}.job{break-inside:avoid}}
 </style>
 </head>
 <body>
-<div class="container">
-<div class="card">
+<a class="skip" href="#main" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
+<header class="top"><div class="topin">
+<div class="brand"><span class="mono" aria-hidden="true">MV</span><span>Marcelo Vianna Pacheco</span></div>
+<nav aria-label="Primary">
+<a href="#frentes" data-pt="Duas frentes" data-en="Two tracks">Duas frentes</a>
+<a href="#destaques" data-pt="Destaques" data-en="Highlights">Destaques</a>
+<a href="#experiencia" data-pt="Experiência" data-en="Experience">Experiência</a>
+<a href="#formacao" data-pt="Formação" data-en="Education">Formação</a>
+<a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
+</nav>
+<div class="lang" role="group" aria-label="Language / Idioma">
+<button type="button" id="btn-pt" aria-pressed="true">PT-BR</button>
+<button type="button" id="btn-en" aria-pressed="false">EN</button>
+</div>
+</div></header>
 
-  <div class="top-bar">
-    <div class="controls">
-      <button class="toggle active" id="btn-pt" onclick="setLang('pt')">🇧🇷 PT-BR</button>
-      <button class="toggle" id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
-    </div>
-    <button class="toggle icon" id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">🌙 Modo Escuro</button>
-  </div>
-
-  <div class="profile">
-    <div class="avatar-wrap">
-      <img src="IMG_20200922_162019_750.jpg" alt="Fotografia de Marcelo Vianna Pacheco">
-    </div>
-    <h1>MARCELO VIANNA PACHECO</h1>
-    <p class="subtitle" id="role"></p>
-    <div class="contact-line" id="contact"></div>
-    <div class="actions">
-      <a class="social-btn btn-linkedin" href="https://www.linkedin.com/in/marceloviannaoffshorestorekeeper/" target="_blank" rel="noopener">
-        <i class="fab fa-linkedin-in"></i><span>LinkedIn</span>
-      </a>
-      <a class="social-btn btn-whatsapp" href="https://whatsform.com/OzMUJ5" target="_blank" rel="noopener">
-        <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
-      </a>
-      <a class="social-btn btn-pdf" id="btn-pdf" href="Curriculo_Marcelo_Vianna_Pacheco.pdf" download="Curriculo_Marcelo_Vianna_Pacheco.pdf">
-        <i class="fas fa-file-pdf"></i><span>Baixar CV (PDF)</span>
-      </a>
-    </div>
-  </div>
-
-  <h2 class="sec-title" id="summaryTitle"></h2>
-  <div class="section-body"><p id="summary"></p></div>
-
-  <h2 class="sec-title" id="expTitle"></h2>
-  <div id="experience"></div>
-
-  <h2 class="sec-title" id="skillsTitle"></h2>
-  <div id="skills" class="chips"></div>
-
-  <h2 class="sec-title" id="eduTitle"></h2>
-  <div id="education" class="entry-list"></div>
-
-  <h2 class="sec-title" id="coursesTitle"></h2>
-  <div id="courses" class="entry-list"></div>
-
-  <h2 class="sec-title" id="extraTitle"></h2>
-  <div id="extra" class="entry-list"></div>
-
-  <h2 class="sec-title" id="langTitle"></h2>
-  <div id="languages" class="lang-list"></div>
-
-  <h2 class="sec-title" id="projectTitle"></h2>
-  <div class="project-card"><p id="projects"></p></div>
-
-  <p class="footer" id="footer"></p>
-
+<main id="main" class="wrap">
+<div class="hero">
+<div>
+<p class="eyebrow" data-pt="Offshore · Materiais, Logística, Ergonomia & SMS/HSE" data-en="Offshore · Materials, Logistics, Ergonomics & HSE">Offshore · Materiais, Logística, Ergonomia & SMS/HSE</p>
+<h1>Marcelo Vianna Pacheco</h1>
+<p class="role" data-pt="Almoxarife Offshore | Educador Físico Offshore" data-en="Offshore Storekeeper | Offshore Physical Education Instructor">Almoxarife Offshore | Educador Físico Offshore</p>
+<p class="lead" data-pt="Oito anos de experiência embarcada em FPSOs, PLSVs, plataformas de perfuração e flotéis, unindo gestão de materiais e logística offshore a educação física, ergonomia e saúde ocupacional. Inglês fluente e disponibilidade imediata para embarque nacional e internacional." data-en="Eight years of offshore experience aboard FPSOs, PLSVs, drilling rigs and flotels, combining materials management and offshore logistics with physical education, ergonomics and occupational health. Fluent English and immediately available for domestic and international mobilization.">Oito anos de experiência embarcada em FPSOs, PLSVs, plataformas de perfuração e flotéis, unindo gestão de materiais e logística offshore a educação física, ergonomia e saúde ocupacional. Inglês fluente e disponibilidade imediata para embarque nacional e internacional.</p>
+<div class="badges">
+<span class="badge">📍 Iguaba Grande/RJ, <span data-pt="Brasil" data-en="Brazil">Brasil</span></span>
+<span class="badge" data-pt="Inglês fluente" data-en="Fluent English">Inglês fluente</span>
+<span class="badge" data-pt="Disponibilidade imediata" data-en="Immediately available">Disponibilidade imediata</span>
+<span class="badge">CBSP · T-HUET <span data-pt="até" data-en="through">até</span> 2031</span>
+</div>
+<div class="cta">
+<a class="btn primary" href="https://wa.me/5522998775857" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="mailto:marcelovianna2010@gmail.com">E-mail</a>
+<a class="btn" href="https://www.linkedin.com/in/marceloviannaoffshorestorekeeper/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 </div>
+<div class="metrics" aria-label="Metrics">
+<div class="metric"><b>8</b><span data-pt="anos de experiência offshore" data-en="years of offshore experience">anos de experiência offshore</span></div>
+<div class="metric"><b>8.000+</b><span data-pt="itens inventariados no Laguna Star" data-en="items inventoried aboard Laguna Star">itens inventariados no Laguna Star</span></div>
+<div class="metric"><b>500+</b><span data-pt="tripulantes multinacionais atendidos na Prosafe" data-en="multinational crew members supported at Prosafe">tripulantes multinacionais atendidos na Prosafe</span></div>
+<div class="metric"><b>2031</b><span data-pt="validade do CBSP e do T-HUET" data-en="CBSP and T-HUET valid through">validade do CBSP e do T-HUET</span></div>
+</div>
+</div>
+
+<section id="frentes">
+<h2 data-pt="Duas frentes profissionais" data-en="Two professional tracks">Duas frentes profissionais</h2>
+<p class="sub" data-pt="Um perfil híbrido real: quem conhece o almoxarifado e o convés também entende o corpo de quem trabalha neles." data-en="A genuinely hybrid profile: someone who knows the warehouse and the deck also understands the bodies of the people who work there.">Um perfil híbrido real: quem conhece o almoxarifado e o convés também entende o corpo de quem trabalha neles.</p>
+<div class="grid2">
+<article class="card">
+<h3 data-pt="Materiais & Logística Offshore" data-en="Offshore Materials & Logistics">Materiais & Logística Offshore</h3>
+<p data-pt="Gestão completa do almoxarifado embarcado: inventário, recebimento, conferência, armazenagem, preservação de sobressalentes, manifestos de carga, backload/pull-in, controle de estoque mínimo/máximo e suporte a manutenção e operações, com conformidade SMS/HSE e controle de químicos por FISPQ/MSDS." data-en="End-to-end offshore warehouse management: inventory, receiving, inspection, storage, spare-parts preservation, cargo manifests, backload/pull-in, min/max stock control and support to maintenance and operations, with HSE compliance and chemical control via FISPQ/MSDS.">Gestão completa do almoxarifado embarcado: inventário, recebimento, conferência, armazenagem, preservação de sobressalentes, manifestos de carga, backload/pull-in, controle de estoque mínimo/máximo e suporte a manutenção e operações, com conformidade SMS/HSE e controle de químicos por FISPQ/MSDS.</p>
+<div class="tags"><span class="tag">SAP R/3</span><span class="tag">SAP MM</span><span class="tag">AMOS Suite</span><span class="tag" data-pt="Inventário" data-en="Inventory">Inventário</span><span class="tag" data-pt="Manifestos" data-en="Cargo manifests">Manifestos</span><span class="tag">Backload</span><span class="tag" data-pt="Preservação" data-en="Preservation">Preservação</span><span class="tag">FISPQ/MSDS</span></div>
+</article>
+<article class="card">
+<h3 data-pt="Educação Física, Ergonomia & Saúde Ocupacional" data-en="Physical Education, Ergonomics & Occupational Health">Educação Física, Ergonomia & Saúde Ocupacional</h3>
+<p data-pt="Na Prosafe, a bordo do flotel UMS Safe Eurus, gerenciou a academia e os programas de condicionamento, ginástica laboral e prevenção de LER/DORT para mais de 500 tripulantes multinacionais, com avaliações físicas, prescrição individualizada e alinhamento a SMS/HSE." data-en="At Prosafe, aboard the flotel UMS Safe Eurus, he managed the gym and the conditioning, workplace-exercise and WRMSD-prevention programs for 500+ multinational crew members, including physical assessments, individualized prescription and HSE alignment.">Na Prosafe, a bordo do flotel UMS Safe Eurus, gerenciou a academia e os programas de condicionamento, ginástica laboral e prevenção de LER/DORT para mais de 500 tripulantes multinacionais, com avaliações físicas, prescrição individualizada e alinhamento a SMS/HSE.</p>
+<div class="tags"><span class="tag" data-pt="Ergonomia" data-en="Ergonomics">Ergonomia</span><span class="tag" data-pt="Ginástica laboral" data-en="Workplace exercise">Ginástica laboral</span><span class="tag">LER/DORT · WRMSD</span><span class="tag" data-pt="Condicionamento" data-en="Conditioning">Condicionamento</span><span class="tag">SMS/HSE</span><span class="tag">CREF</span></div>
+</article>
+</div>
+</section>
+
+<section id="destaques">
+<h2 data-pt="Destaques de impacto" data-en="Impact highlights">Destaques de impacto</h2>
+<div class="high">
+<article class="card"><p class="num">8.000+</p><h3 data-pt="Inventário no Laguna Star" data-en="Laguna Star inventory">Inventário no Laguna Star</h3><p data-pt="Durante a travessia de 75 dias do navio-sonda Laguna Star, de Singapura ao Brasil, inventariou e controlou mais de 8.000 itens em SAP R/3 e SAP MM. O trabalho da equipe evitou contratar almoxarifes extras ou empresa terceirizada na chegada, economizando milhares de dólares." data-en="During the drillship Laguna Star's 75-day voyage from Singapore to Brazil, he inventoried and controlled 8,000+ items in SAP R/3 and SAP MM. The team's work avoided hiring extra storekeepers or a third-party company on arrival, saving thousands of dollars.">Durante a travessia de 75 dias do navio-sonda Laguna Star, de Singapura ao Brasil, inventariou e controlou mais de 8.000 itens em SAP R/3 e SAP MM. O trabalho da equipe evitou contratar almoxarifes extras ou empresa terceirizada na chegada, economizando milhares de dólares.</p></article>
+<article class="card"><p class="num">36×36</p><h3 data-pt="Dalian e Porto Triunfo" data-en="Dalian and Porto Triunfo">Dalian e Porto Triunfo</h3><p data-pt="Na Atlantica Management, trabalhou no estaleiro de Dalian, na China, nos últimos três meses de finalização da plataforma, estruturando o almoxarifado desde o zero. Depois, no Porto Triunfo (RJ), respondeu pela logística porto-plataforma, conferências, notas e inventário." data-en="At Atlantica Management, he worked at the Dalian shipyard in China during the platform's final three months of completion, building the warehouse from scratch. Later, at Porto Triunfo (Rio de Janeiro), he handled port-to-platform logistics, inspections, documentation and inventory.">Na Atlantica Management, trabalhou no estaleiro de Dalian, na China, nos últimos três meses de finalização da plataforma, estruturando o almoxarifado desde o zero. Depois, no Porto Triunfo (RJ), respondeu pela logística porto-plataforma, conferências, notas e inventário.</p></article>
+<article class="card"><p class="num">500+</p><h3 data-pt="Saúde da tripulação na Prosafe" data-en="Crew health at Prosafe">Saúde da tripulação na Prosafe</h3><p data-pt="Como Educador Físico Offshore no UMS Safe Eurus, cuidou do condicionamento e do bem-estar de mais de 500 tripulantes multinacionais, unindo ergonomia, prevenção de lesões e saúde mental à rotina operacional offshore." data-en="As Offshore Physical Education Instructor aboard UMS Safe Eurus, he supported the conditioning and well-being of 500+ multinational crew members, bringing ergonomics, injury prevention and mental-health support into offshore operations.">Como Educador Físico Offshore no UMS Safe Eurus, cuidou do condicionamento e do bem-estar de mais de 500 tripulantes multinacionais, unindo ergonomia, prevenção de lesões e saúde mental à rotina operacional offshore.</p></article>
+</div>
+</section>
+
+<section id="experiencia">
+<h2 data-pt="Experiência profissional" data-en="Professional experience">Experiência profissional</h2>
+<p class="sub" data-pt="Trajetória alinhada à CTPS, com a operação/unidade em destaque e o empregador formal indicado quando aplicável." data-en="Career history aligned with official employment records, highlighting the operation/unit and noting the formal employer where applicable.">Trajetória alinhada à CTPS, com a operação/unidade em destaque e o empregador formal indicado quando aplicável.</p>
+<div class="timeline" id="timeline"></div>
+</section>
+
+<section id="formacao">
+<h2 data-pt="Formação" data-en="Education">Formação</h2>
+<div class="list" id="education"></div>
+</section>
+
+<section>
+<h2 data-pt="Certificações e registros" data-en="Certifications & registrations">Certificações e registros</h2>
+<p class="sub" data-pt="Treinamentos offshore realizados na ETEC Status. CBSP e T-HUET válidos até 2031." data-en="Offshore training completed at ETEC Status. CBSP and T-HUET valid through 2031.">Treinamentos offshore realizados na ETEC Status. CBSP e T-HUET válidos até 2031.</p>
+<div class="card"><div class="tags" style="margin-top:0">
+<span class="tag">CBSP · 2031</span><span class="tag">T-HUET · 2031</span><span class="tag">CPSO</span><span class="tag">CACI</span><span class="tag">CESS</span><span class="tag">EMCIA</span><span class="tag">NR-11</span><span class="tag">NR-17</span><span class="tag">NR-33</span><span class="tag">NR-34</span><span class="tag">NR-35</span><span class="tag">NR-37</span>
+<span class="tag" data-pt="CFT ativo" data-en="Active CFT registration">CFT ativo</span><span class="tag" data-pt="CREF ativo" data-en="Active CREF registration">CREF ativo</span>
+</div></div>
+</section>
+
+<section>
+<h2 data-pt="Idiomas" data-en="Languages">Idiomas</h2>
+<div class="list">
+<div class="item"><b data-pt="Português" data-en="Portuguese">Português</b><span data-pt="Nativo" data-en="Native">Nativo</span></div>
+<div class="item"><b data-pt="Inglês" data-en="English">Inglês</b><span data-pt="Fluente" data-en="Fluent">Fluente</span></div>
+<div class="item"><b data-pt="Espanhol" data-en="Spanish">Espanhol</b><span data-pt="Básico" data-en="Basic">Básico</span></div>
+<div class="item"><b data-pt="Disponibilidade" data-en="Availability">Disponibilidade</b><span data-pt="Imediata, nacional e internacional" data-en="Immediate, domestic and international">Imediata, nacional e internacional</span></div>
+</div>
+</section>
+
+<section id="contato">
+<h2 data-pt="Baixar currículo em PDF" data-en="Download resume (PDF)">Baixar currículo em PDF</h2>
+<p class="sub" data-pt="Quatro versões atualizadas, uma para cada frente e idioma." data-en="Four updated versions, one for each track and language.">Quatro versões atualizadas, uma para cada frente e idioma.</p>
+<div class="downloads">
+<a class="dl" href="Marcelo-Vianna-Pacheco_Almoxarife-Offshore_PT-BR.pdf" download><b>Almoxarife Offshore</b><span>PDF · PT-BR</span></a>
+<a class="dl" href="Marcelo-Vianna-Pacheco_Offshore-Storekeeper_EN.pdf" download><b>Offshore Storekeeper</b><span>PDF · EN</span></a>
+<a class="dl" href="Marcelo-Vianna-Pacheco_Educador-Fisico-Offshore_PT-BR.pdf" download><b>Educador Físico Offshore</b><span>PDF · PT-BR</span></a>
+<a class="dl" href="Marcelo-Vianna-Pacheco_Offshore-Physical-Education-Instructor_EN.pdf" download><b>Offshore Physical Education Instructor</b><span>PDF · EN</span></a>
+</div>
+<div class="cta">
+<a class="btn primary" href="https://wa.me/5522998775857" target="_blank" rel="noopener">WhatsApp · +55 (22) 9 9877-5857</a>
+<a class="btn" href="mailto:marcelovianna2010@gmail.com">marcelovianna2010@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/marceloviannaoffshorestorekeeper/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</section>
+
+<footer>
+<span>© 2026 Marcelo Vianna Pacheco · Iguaba Grande/RJ, <span data-pt="Brasil" data-en="Brazil">Brasil</span></span>
+<span class="noprint" data-pt="Almoxarife Offshore | Educador Físico Offshore" data-en="Offshore Storekeeper | Offshore Physical Education Instructor">Almoxarife Offshore | Educador Físico Offshore</span>
+</footer>
+</main>
 
 <script>
-const t = {
-en: {
-role: "Offshore Physical Educator | Lifestyle &amp; Wellness Instructor | Sports &amp; Leisure Technician",
-  contact: "marcelovianna2010@gmail.com | +55 (22) 9 9877-5857 | Iguaba Grande / Cabo Frio - RJ, Brazil",
-  summaryTitle: "SUMMARY",
-  summary: "Physical Education and Occupational Health professional with a solid career in Oil &amp; Gas, specialized in gym management, ergonomics and DORT/RSI prevention for multinational crews. At Prosafe, I led conditioning and wellness programs onboard the UMS Safe Eurus flotel for more than 500 crew members, aligning physical preparation, mental health and SMS risk mitigation. With over 10 years of experience in Offshore Logistics and Warehousing (FPSO, PLSV and Flotel), I hold deep knowledge of the heavy deck routine and the physical demands onboard, delivering highly realistic ergonomic interventions.",
-  expTitle: "EXPERIENCE",
-  experience: `
-    <div class="item">
-      <div class="job-header">
-        <h3>Prosafe – Offshore Physical Educator / Gym Instructor</h3>
-        <span class="period">2019 – 2021 | Flotel UMS Safe Eurus</span>
-      </div>
-      <p>Led conditioning and wellness programs onboard the UMS Safe Eurus flotel for more than 500 crew members, aligning physical preparation, mental health and SMS risk mitigation. Managed gym operations and delivered personalized training focused on injury prevention, ergonomics and DORT/RSI prevention for multinational crews.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Empresarial Consultoria LTDA – Offshore Storekeeper</h3>
-        <span class="period">2019 – 2019 (temporary contract) | Petrobras FPSO P-77</span>
-      </div>
-      <p>Managed and supervised warehouse material control using SAP R/3 for inventory management and stock control across Petrobras offshore units, including the organization, verification and maintenance of all materials entering and leaving the platform.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Subsea7 – Operational Offshore Storekeeper</h3>
-        <span class="period">2015 – 2017 | PLSV Vessels (Seven Rio, Seven Mar, Seven Waves)</span>
-      </div>
-      <p>Coordinated inventory operations and warehouse structure planning using the TEROMARINE – TM v2 system, and created/managed logistics manifests for offshore material loading and unloading, maintaining operational organization and supply chain traceability.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>OOS Internacional – Offshore Storekeeper</h3>
-        <span class="period">2014 – 2014 (temporary contract) | Flotel Prometheus</span>
-      </div>
-      <p>Acted as Warehouse Coordinator and Manager, supervising operations, structural planning and the management of material requests onboard.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Atlantica Management (USA) Inc. – Materials Coordinator | Offshore Storekeeper</h3>
-        <span class="period">2013 – 2014 | Drilling Platform (China/Brazil)</span>
-      </div>
-      <p>Oversaw materials and warehouse operations during the platform project development phase, managing warehouse layout, inventory organization and operational structuring to ensure readiness for deployment in Brazil, using AMOS and SAP systems.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>MODEC – Assistant Offshore Storekeeper</h3>
-        <span class="period">2013 – 2014 (temporary contract) | FPSO Cidade de Santos</span>
-      </div>
-      <p>Responsible for inventory control, creation and management of material requests onboard and warehouse organization, using the AMOS Business Suite 9 system.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>McDermott International, Ltd – Offshore Storekeeper</h3>
-        <span class="period">2012 – 2012 (temporary contract) | PLSV Agile</span>
-      </div>
-      <p>Provided offshore storekeeping and administrative support for the unit's operations.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Queiroz Galvão Óleo e Gás – Assistant Offshore Storekeeper</h3>
-        <span class="period">2012 – 2012 (temporary contract) | Drillship Laguna Star</span>
-      </div>
-      <p>Participated in the unit's voyage from Singapore to Brazil (75 days), supporting the full unloading process and a complete inventory of more than 8,000 items.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Academia Bodyart – Strength Training &amp; CrossFit Instructor</h3>
-        <span class="period">2009 – 2012 | Brazil</span>
-      </div>
-      <p>Instructor of strength training and CrossFit.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Academia Espaço WC &amp; CIA – Internship Instructor</h3>
-        <span class="period">2006 – 2009 | Brazil</span>
-      </div>
-      <p>Internship as a strength training and aerobic activities instructor.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Brazilian Air Force (FAB) – Military Soldier S2</h3>
-        <span class="period">2004 – 2008 | Galeão Military Base, Brazil</span>
-      </div>
-      <p>Served in the Infantry and IT Department, supporting military operational activities, discipline routines, security procedures and technical IT support.</p>
-    </div>
-  `,
-  skillsTitle: "SKILLS",
-  skills: ["Strength Training","Physical Preparation","Physical Assessment","Physical Conditioning","Quality of Life","Occupational Health","Health Promotion","Ergonomics","Injury Prevention","Personalized Training","Humanized Care","Teamwork","Communication","Planning","Organization","Results Orientation","Workplace Safety","Offshore Warehousing","Inventory Management","Offshore Logistics"],
-  eduTitle: "EDUCATION",
-  education: [
-    { title: "Specialization in Nutrition", sub: "Estácio de Sá University · ongoing, expected 2028/2029" },
-    { title: "Degree in Physical Education (Licentiate &amp; Bachelor)", sub: "Estácio de Sá University · 2008" },
-    { title: "Technical Course in Industrial Mechanics", sub: "CETEPS Rio das Ostras · 2010" },
-    { title: "Advanced Hardware &amp; Computers Course", sub: "CEFET/RJ · 2004" }
-  ],
-  coursesTitle: "COURSES / CERTIFICATIONS",
-  courses: [
-    { name: "CBSP – Basic Safety Platform Course", sub: "Curso Básico de Segurança de Plataforma" },
-    { name: "CPSO – Offshore First Aid Course (First Aid)", sub: "Curso de Primeiros Socorros Offshore" },
-    { name: "NR-11 – Transport, Movement, Storage and Handling of Materials", sub: "Transporte, Movimentação, Armazenagem e Manuseio de Materiais" },
-    { name: "NR-33 – Safety and Health in Confined Spaces", sub: "Segurança e Saúde nos Trabalhos em Espaços Confinados" },
-    { name: "NR-34 – Working Conditions and Environment in Shipbuilding, Repair and Dismantling Naval", sub: "Condições e Meio Ambiente de Trabalho na Indústria Naval" },
-    { name: "NR-35 – Work at Height", sub: "Trabalho em Altura" },
-    { name: "NR-37 – Safety and Health on Oil Platforms", sub: "Segurança e Saúde em Plataformas de Petróleo" }
-  ],
-  extraTitle: "ADDITIONAL INFORMATION",
-  extra: [
-    "Up-to-date vaccinations",
-    "Immediate availability",
-    "Available for national and international travel and boardings",
-    "Advanced computer skills – Microsoft Office",
-    "CREF 000166-C/RJ",
-    "CFT 0005731755"
-  ],
-  langTitle: "LANGUAGES",
-  projectTitle: "PROJECTS", projects: "Online CV: <a href='https://marcelo-vianna-gym-instructor-cv.vercel.app' target='_blank' rel='noopener'>marcelo-vianna-gym-instructor-cv.vercel.app</a>",
-  languages: [ { name: "Portuguese", level: "Native" }, { name: "English", level: "Fluent" } ]
-},
-pt: {
-  role: "Educador Físico Offshore | Instrutor de Qualidade de Vida | Wellness Offshore | Técnico de Esporte e Lazer",
-  contact: "marcelovianna2010@gmail.com | +55 (22) 9 9877-5857 | Iguaba Grande / Cabo Frio - RJ, Brasil",
-  summaryTitle: "RESUMO",
-  summary: "Profissional de Educação Física e Saúde Ocupacional com sólida trajetória em Óleo &amp; Gás, especializado na gestão de academias, ergonomia e prevenção de DORT/LER para tripulações multinacionais. Na Prosafe, liderei programas de condicionamento e bem-estar a bordo do flotel UMS Safe Eurus para mais de 500 tripulantes, alinhando preparação física, saúde mental e mitigação de riscos de SMS. Com mais de 10 anos de vivência em Logística e Almoxarifado Offshore (FPSO, PLSV e Flotel), possuo profundo conhecimento da rotina pesada de convés e das exigências físicas a bordo, garantindo intervenções ergonômicas altamente realistas.",
-  expTitle: "EXPERIÊNCIA",
-  experience: `
-<div class="item">
-      <div class="job-header">
-        <h3>Prosafe – Educador Físico Offshore / Instrutor de Academia</h3>
-        <span class="period">2019 – 2021 | Flotel UMS Safe Eurus</span>
-      </div>
-      <p>Liderei programas de condicionamento e bem-estar a bordo do flotel UMS Safe Eurus para mais de 500 tripulantes, alinhando preparação física, saúde mental e mitigação de riscos de SMS. Gerenciei as operações da academia e ofereci treinamento personalizado focado na prevenção de lesões, ergonomia e prevenção de DORT/LER para tripulações multinacionais.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Empresarial Consultoria LTDA – Almoxarife Offshore</h3>
-        <span class="period">2019 – 2019 (contrato temporário) | FPSO P-77 (Petrobras)</span>
-      </div>
-      <p>Gerenciei e supervisionei o controle de materiais do almoxarifado utilizando o SAP R/3 para gestão de inventário e controle de estoque nas unidades offshore da Petrobras, incluindo a organização, verificação e manutenção de todos os materiais que entram e saem da plataforma.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Subsea7 – Almoxarife Operacional Offshore</h3>
-        <span class="period">2015 – 2017 | Embarcações PLSV (Seven Rio, Seven Mar, Seven Waves)</span>
-      </div>
-      <p>Coordenei as operações de inventário e o planejamento da estrutura do almoxarifado utilizando o sistema TEROMARINE – TM v2, e criei/gerenciei manifestos logísticos para carga e descarga de materiais offshore, mantendo a organização operacional e a rastreabilidade da cadeia de suprimentos.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>OOS Internacional – Almoxarife Offshore</h3>
-        <span class="period">2014 – 2014 (contrato temporário) | Flotel Prometheus</span>
-      </div>
-      <p>Atuei como Coordenador e Gerente de Almoxarifado, supervisionando as operações, o planejamento estrutural e a gestão das solicitações de materiais a bordo.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Atlantica Management (USA) Inc. – Coordenador de Materiais | Almoxarife Offshore</h3>
-        <span class="period">2013 – 2014 | Plataforma de Perfuração (China/Brasil)</span>
-      </div>
-      <p>Supervisionei materiais e operações de almoxarifado durante a fase de desenvolvimento do projeto da plataforma, gerenciando o layout do almoxarifado, a organização do estoque e a estruturação operacional para garantir a prontidão para implantação no Brasil, utilizando os sistemas AMOS e SAP.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>MODEC – Almoxarife Assistente Offshore</h3>
-        <span class="period">2013 – 2014 (contrato temporário) | FPSO Cidade de Santos</span>
-      </div>
-      <p>Responsável pelo controle de estoque, criação e gestão de solicitações de materiais a bordo e organização do almoxarifado, utilizando o sistema AMOS Business Suite 9.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>McDermott International, Ltd – Almoxarife Offshore</h3>
-        <span class="period">2012 – 2012 (contrato temporário) | PLSV Agile</span>
-      </div>
-      <p>Prestação de serviços de almoxarifado e apoio administrativo offshore para as operações da unidade.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Queiroz Galvão Óleo e Gás – Almoxarife Assistente Offshore</h3>
-        <span class="period">2012 – 2012 (contrato temporário) | Drillship Laguna Star</span>
-      </div>
-      <p>Participei da viagem da unidade de Singapura para o Brasil (75 dias), apoiando todo o processo de descarregamento de materiais e a realização de um inventário completo de mais de 8.000 itens.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Academia Bodyart – Instrutor de Musculação e CrossFit</h3>
-        <span class="period">2009 – 2012 | Brasil</span>
-      </div>
-      <p>Instrutor de musculação e CrossFit.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Academia Espaço WC &amp; CIA – Estágio / Instrutor</h3>
-        <span class="period">2006 – 2009 | Brasil</span>
-      </div>
-      <p>Estágio como instrutor de musculação e atividades aeróbicas.</p>
-    </div>
-
-    <div class="item">
-      <div class="job-header">
-        <h3>Força Aérea Brasileira (FAB) – Soldado Militar S2</h3>
-        <span class="period">2004 – 2008 | Base Militar do Galeão, Brasil</span>
-      </div>
-      <p>Servi na Infantaria e no Departamento de Informática, apoiando atividades operacionais militares, rotinas disciplinares, procedimentos de segurança e suporte técnico em Tecnologia da Informação.</p>
-    </div>
-  `,
-skillsTitle: "COMPETÊNCIAS",
-  skills: ["Musculação","Preparação Física","Avaliação Física","Condicionamento Físico","Qualidade de Vida","Saúde Ocupacional","Promoção de Saúde","Ergonomia","Prevenção de Lesões","Treinamento Personalizado","Atendimento Humanizado","Trabalho em Equipe","Comunicação","Planejamento","Organização","Foco em Resultados","Segurança no Trabalho","Almoxarifado Offshore","Gestão de Inventário","Logística Offshore"],
-  eduTitle: "EDUCAÇÃO",
-  education: [
-    { title: "Pós-graduação em Nutrição", sub: "Universidade Estácio de Sá · em andamento, previsto para 2028/2029" },
-    { title: "Licenciatura e Bacharelado em Educação Física", sub: "Universidade Estácio de Sá · concluído em 2008" },
-    { title: "Curso Técnico em Mecânica Industrial", sub: "Escola Técnica CETEPS Rio das Ostras · concluído em 2010" },
-    { title: "Curso Avançado de Hardware &amp; Computadores", sub: "CEFET/RJ · concluído em 2004" }
-  ],
-  coursesTitle: "CURSOS / CERTIFICAÇÕES",
-  courses: [
-    { name: "CBSP", sub: "Curso Básico de Segurança de Plataforma" },
-    { name: "CPSO", sub: "Curso de Primeiros Socorros Offshore" },
-    { name: "NR11", sub: "Transporte, Movimentação, Armazenagem e Manuseio de Materiais" },
-    { name: "NR33", sub: "Segurança e Saúde nos Trabalhos em Espaços Confinados" },
-    { name: "NR34", sub: "Condições e Meio Ambiente de Trabalho na Indústria da Construção, Reparação e Desmonte Naval" },
-    { name: "NR35", sub: "Trabalho em Altura" },
-    { name: "NR37", sub: "Segurança e Saúde em Plataformas de Petróleo" }
-  ],
-  extraTitle: "INFORMAÇÕES ADICIONAIS",
-  extra: [
-    "Vacinas atualizadas",
-    "Disponibilidade imediata",
-    "Disponibilidade para viagens e embarques (Nacional &amp; Internacional)",
-    "Conhecimento avançado de informática – Pacote Office",
-    "CREF 000166-C/RJ",
-    "CFT 0005731755"
-  ],
-  langTitle: "IDIOMAS",
-  projectTitle: "PROJETOS", projects: "Currículo online: <a href='https://marcelo-vianna-gym-instructor-cv.vercel.app' target='_blank' rel='noopener'>marcelo-vianna-gym-instructor-cv.vercel.app</a>",
-  languages: [ { name: "Português", level: "Nativo" }, { name: "Inglês", level: "Fluente" } ]
+const JOBS=[
+{when:{pt:"Jan/2023 — atual",en:"Jan 2023 — present"},title:{pt:"Educador Físico — Academia Body Plus (meio período)",en:"Physical Education Instructor — Academia Body Plus (part-time)"},desc:{pt:"Atuação atual em treinamento e condicionamento físico, mantendo disponibilidade imediata para embarque offshore.",en:"Current role in physical training and conditioning, while remaining immediately available for offshore mobilization."}},
+{when:{pt:"Jan/2022 — Dez/2022",en:"Jan 2022 — Dec 2022"},title:{pt:"Autônomo — Desenvolvimento Web",en:"Self-employed — Web Development"},desc:{pt:"Microempresa com sócio na criação e desenvolvimento de sites e lojas virtuais, plataformas online e redes sociais.",en:"Microbusiness with a partner creating and developing websites and e-commerce stores, online platforms and social media."}},
+{when:{pt:"Out/2019 — Dez/2021",en:"Oct 2019 — Dec 2021"},title:{pt:"Educador Físico Offshore — Prosafe, Flotel UMS Safe Eurus (via OSM do Brasil / Atlas Professionals)",en:"Offshore Physical Education Instructor — Prosafe, Flotel UMS Safe Eurus (via OSM do Brasil / Atlas Professionals)"},desc:{pt:"Gestão da academia e dos programas de condicionamento, ginástica laboral, ergonomia e prevenção de LER/DORT para mais de 500 tripulantes multinacionais, com avaliações físicas e alinhamento a SMS/HSE.",en:"Managed the gym and conditioning, workplace-exercise, ergonomics and WRMSD-prevention programs for 500+ multinational crew members, including physical assessments and HSE alignment."}},
+{when:{pt:"Set/2019 — Out/2019",en:"Sep 2019 — Oct 2019"},title:{pt:"Almoxarife Offshore — Empresarial Assessoria, FPSO P-77",en:"Offshore Storekeeper — Empresarial Assessoria, FPSO P-77"},desc:{pt:"Almoxarifado, inventário e controle de materiais em SAP R/3 e SAP MM.",en:"Warehouse, inventory and materials control in SAP R/3 and SAP MM."}},
+{when:{pt:"Jul/2015 — Out/2017",en:"Jul 2015 — Oct 2017"},title:{pt:"Almoxarife Offshore — Subsea7 (PLSVs Seven Mar, Seven Seas, Seven Waves e Seven Rio)",en:"Offshore Storekeeper — Subsea7 (PLSVs Seven Mar, Seven Seas, Seven Waves and Seven Rio)"},desc:{pt:"Gestão de materiais, inventário, recebimento, preservação, manifestos e backload em AMOS Suite, apoiando manutenção e operações de lançamento de linhas.",en:"Materials management, inventory, receiving, preservation, manifests and backload in AMOS Suite, supporting maintenance and pipelay operations."}},
+{when:{pt:"Mai/2014 — Nov/2014",en:"May 2014 — Nov 2014"},title:{pt:"Almoxarife Offshore — BlueOOS / OOS Internacional, Flotel Prometheus (via Atlas Professionals)",en:"Offshore Storekeeper — BlueOOS / OOS Internacional, Flotel Prometheus (via Atlas Professionals)"},desc:{pt:"Almoxarifado e controle de materiais em AMOS Suite a bordo de flotel.",en:"Warehouse and materials control in AMOS Suite aboard a flotel."}},
+{when:{pt:"Jun/2013 — Abr/2014",en:"Jun 2013 — Apr 2014"},title:{pt:"Almoxarife / Coordenador de Materiais — Atlantica Management (via Águas Brasileiras / Bassdrill Brasil)",en:"Storekeeper / Materials Coordinator — Atlantica Management (via Águas Brasileiras / Bassdrill Brasil)"},desc:{pt:"Estaleiro de Dalian, China, em escala 36×36 nos últimos três meses de finalização da plataforma: logística local, conferências, notas fiscais, reuniões com empresas de frete/logística e estruturação física do almoxarifado desde o zero, em AMOS Suite. Depois, no Porto Triunfo (RJ), logística porto-plataforma, entradas/saídas, notas e inventário.",en:"Dalian shipyard, China, on a 36×36 rotation during the platform's final three months: local logistics, inspections, invoices, meetings with shipyard freight/logistics companies and building the warehouse from scratch, in AMOS Suite. Later, at Porto Triunfo (Rio de Janeiro), port-to-platform logistics, inbound/outbound control, documentation and inventory."}},
+{when:{pt:"Fev/2013 — Mai/2013",en:"Feb 2013 — May 2013"},title:{pt:"Almoxarife Offshore — MODEC, FPSO Cidade de Santos (via G-Comex)",en:"Offshore Storekeeper — MODEC, FPSO Cidade de Santos (via G-Comex)"},desc:{pt:"Almoxarifado de FPSO, inventário e movimentação de materiais em SAP R/3 e SAP MM, com padrões SMS/HSE.",en:"FPSO warehouse, inventory and materials movement in SAP R/3 and SAP MM, under HSE standards."}},
+{when:{pt:"Set/2012 — Dez/2012",en:"Sep 2012 — Dec 2012"},title:{pt:"Almoxarife Offshore — McDermott, PLSV Agile (via G-Comex)",en:"Offshore Storekeeper — McDermott, PLSV Agile (via G-Comex)"},desc:{pt:"Controle de materiais e almoxarifado embarcado em AMOS Suite.",en:"Offshore materials and warehouse control in AMOS Suite."}},
+{when:{pt:"Mai/2012 — Ago/2012",en:"May 2012 — Aug 2012"},title:{pt:"Almoxarife Offshore — Queiroz Galvão, Navio-Sonda Laguna Star (via G-Comex)",en:"Offshore Storekeeper — Queiroz Galvão, Drillship Laguna Star (via G-Comex)"},desc:{pt:"Inventário e controle de mais de 8.000 itens em SAP R/3 e SAP MM durante a travessia de 75 dias de Singapura ao Brasil, evitando contratações extras na chegada e economizando milhares de dólares.",en:"Inventory and control of 8,000+ items in SAP R/3 and SAP MM during the 75-day voyage from Singapore to Brazil, avoiding extra hires on arrival and saving thousands of dollars."}},
+{when:{pt:"Dez/2009 — Dez/2012",en:"Dec 2009 — Dec 2012"},title:{pt:"Instrutor de Força & Condicionamento / CrossFit — Academia BodyArt, Cabo Frio/RJ (complementar)",en:"Strength & Conditioning / CrossFit Instructor — Academia BodyArt, Cabo Frio/RJ (complementary)"},desc:{pt:"Treinamento de força e condicionamento físico.",en:"Strength training and physical conditioning."}},
+{when:{pt:"Jan/2010 — Ago/2011",en:"Jan 2010 — Aug 2011"},title:{pt:"Web Designer / Artista Visual — Web Sigma Serviços para Internet",en:"Web Designer / Visual Artist — Web Sigma Serviços para Internet"},desc:{pt:"Criação visual e desenvolvimento para internet.",en:"Visual design and web development."}},
+{when:{pt:"Jan/2004 — Dez/2008",en:"Jan 2004 — Dec 2008"},title:{pt:"Soldado Militar S2 — Força Aérea Brasileira",en:"Military Soldier S2 — Brazilian Air Force"},desc:{pt:"Infantaria, departamento de TI, apoio administrativo, controle patrimonial/de materiais e inventário.",en:"Infantry, IT department, administrative support, asset/material control and inventory."}}
+];
+const EDU=[
+{title:{pt:"Pós-graduação em Ergonomia",en:"Postgraduate Degree in Ergonomics"},sub:{pt:"Universidade Estácio de Sá · Mar/2026 — Ago/2026, concluída",en:"Universidade Estácio de Sá · Mar 2026 — Aug 2026, completed"}},
+{title:{pt:"Tecnólogo em Gestão da Logística, Materiais e Supply Chain",en:"Technologist in Logistics, Materials & Supply Chain Management"},sub:{pt:"Universidade Estácio de Sá · Fev/2019 — Dez/2021",en:"Universidade Estácio de Sá · Feb 2019 — Dec 2021"}},
+{title:{pt:"Técnico em Mecânica Industrial",en:"Industrial Mechanics Technician"},sub:{pt:"CETEPS · Mar/2013 — Nov/2014",en:"CETEPS · Mar 2013 — Nov 2014"}},
+{title:{pt:"Bacharelado em Educação Física",en:"Bachelor's Degree in Physical Education"},sub:{pt:"Universidade Estácio de Sá · Fev/2005 — Dez/2008",en:"Universidade Estácio de Sá · Feb 2005 — Dec 2008"}},
+{title:{pt:"Informática e Hardware Avançado",en:"Advanced Computing & Hardware"},sub:{pt:"UFCIRJ · Ago/2002 — Ago/2004",en:"UFCIRJ · Aug 2002 — Aug 2004"}}
+];
+let lang="pt";
+function render(){
+ document.documentElement.lang=lang==="pt"?"pt-BR":"en";
+ document.querySelectorAll("[data-pt]").forEach(el=>{el.textContent=el.dataset[lang];});
+ document.getElementById("btn-pt").setAttribute("aria-pressed",lang==="pt");
+ document.getElementById("btn-en").setAttribute("aria-pressed",lang==="en");
+ document.title=lang==="pt"?"Marcelo Vianna Pacheco — Almoxarife Offshore | Educador Físico Offshore":"Marcelo Vianna Pacheco — Offshore Storekeeper | Offshore Physical Education Instructor";
+ const tl=document.getElementById("timeline");tl.innerHTML="";
+ JOBS.forEach(j=>{const d=document.createElement("article");d.className="job";
+  const w=document.createElement("p");w.className="when";w.textContent=j.when[lang];
+  const h=document.createElement("h3");h.textContent=j.title[lang];
+  const p=document.createElement("p");p.textContent=j.desc[lang];
+  d.append(w,h,p);tl.appendChild(d);});
+ const ed=document.getElementById("education");ed.innerHTML="";
+ EDU.forEach(e=>{const d=document.createElement("div");d.className="item";
+  const b=document.createElement("b");b.textContent=e.title[lang];
+  const s=document.createElement("span");s.textContent=e.sub[lang];
+  d.append(b,s);ed.appendChild(d);});
+ try{localStorage.setItem("mv-lang",lang);}catch(e){}
 }
-};
-const ICONS = { email: "fas fa-envelope", phone: "fas fa-phone", pin: "fas fa-map-marker-alt" };
-
-function renderContact(c) {
-  const parts = c.split(" | ");
-  const icons = [ICONS.email, ICONS.phone, ICONS.pin];
-  return parts.map((p, i) => `<span><i class="${icons[i] || ICONS.pin}"></i>${p}</span>`).join("");
-}
-
-function setLang(l) {
-  document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
-  document.getElementById('btn-pt').classList.toggle('active', l === 'pt');
-  document.getElementById('btn-en').classList.toggle('active', l === 'en');
-  const pdfBtn = document.getElementById('btn-pdf');
-  pdfBtn.querySelector('span').textContent = l === 'en' ? 'Download CV (PDF)' : 'Baixar CV (PDF)';
-
-  document.getElementById('role').innerHTML = t[l].role;
-  document.getElementById('contact').innerHTML = renderContact(t[l].contact);
-  document.getElementById('summaryTitle').innerHTML = t[l].summaryTitle;
-  document.getElementById('summary').innerHTML = t[l].summary;
-  document.getElementById('expTitle').innerHTML = t[l].expTitle;
-  document.getElementById('experience').innerHTML = t[l].experience;
-  document.getElementById('skillsTitle').innerHTML = t[l].skillsTitle;
-  document.getElementById('skills').innerHTML = t[l].skills.map(s => `<span class="chip">${s}</span>`).join('');
-  document.getElementById('eduTitle').innerHTML = t[l].eduTitle;
-  document.getElementById('education').innerHTML = t[l].education.map(e =>
-    `<div class="entry"><i class="fas fa-graduation-cap entry-marker"></i><div><strong>${e.title}</strong><div class="sub">${e.sub}</div></div></div>`
-  ).join('');
-  document.getElementById('coursesTitle').innerHTML = t[l].coursesTitle;
-  document.getElementById('courses').innerHTML = t[l].courses.map(c =>
-    `<div class="entry"><i class="fas fa-certificate entry-marker"></i><div><strong>${c.name}</strong><div class="sub">${c.sub}</div></div></div>`
-  ).join('');
-  document.getElementById('extraTitle').innerHTML = t[l].extraTitle;
-  document.getElementById('extra').innerHTML = t[l].extra.map(x =>
-    `<div class="entry"><i class="fas fa-check-circle entry-marker"></i><div><strong>${x}</strong></div></div>`
-  ).join('');
-  document.getElementById('projectTitle').innerHTML = t[l].projectTitle;
-  document.getElementById('projects').innerHTML = t[l].projects;
-  document.getElementById('langTitle').innerHTML = t[l].langTitle;
-  document.getElementById('languages').innerHTML = t[l].languages.map(x =>
-    `<div class="lang-item"><span class="name">${x.name}</span><span class="level">${x.level}</span></div>`
-  ).join('');
-  document.getElementById('footer').innerHTML = '© ' + new Date().getFullYear() + ' Marcelo Vianna Pacheco';
-}
-
-function toggleTheme() {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  const btn = document.getElementById('theme-toggle');
-  btn.innerHTML = next === 'dark' ? '☀️ Modo Claro' : '🌙 Modo Escuro';
-  try { localStorage.setItem('theme', next); } catch (e) {}
-}
-
-// Restaura o tema salvo
-(function initTheme() {
-  let saved = null;
-  try { saved = localStorage.getItem('theme'); } catch (e) {}
-  const dark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  document.getElementById('theme-toggle').innerHTML = dark ? '☀️ Modo Claro' : '🌙 Modo Escuro';
-})();
-
-// Inicializa no idioma português
-setLang('pt');
+document.getElementById("btn-pt").addEventListener("click",()=>{lang="pt";render();});
+document.getElementById("btn-en").addEventListener("click",()=>{lang="en";render();});
+try{const saved=localStorage.getItem("mv-lang");if(saved==="en"||saved==="pt")lang=saved;}catch(e){}
+render();
 </script>
-
-<!-- ============================================================ -->
-<!-- Conteúdo de texto para sistemas ATS, RH e bots de triagem   -->
-<!-- ============================================================ -->
-<noscript>
-<div style="font-family:sans-serif;max-width:960px;margin:20px auto;padding:20px;line-height:1.6;color:#222;">
-  <h1>MARCELO VIANNA PACHECO</h1>
-  <p>Educador Físico Offshore | Instrutor de Qualidade de Vida | Wellness Offshore | Técnico de Esporte e Lazer</p>
-  <p>marcelovianna2010@gmail.com | +55 (22) 9 9877-5857 | Iguaba Grande / Cabo Frio - RJ, Brasil</p>
-
-  <h2>Resumo</h2>
-  <p>Profissional de Educação Física e Saúde Ocupacional com sólida trajetória em Óleo &amp; Gás, especializado na gestão de academias, ergonomia e prevenção de DORT/LER para tripulações multinacionais. Na Prosafe, liderei programas de condicionamento e bem-estar a bordo do flotel UMS Safe Eurus para mais de 500 tripulantes. Mais de 10 anos de vivência em Logística e Almoxarifado Offshore (FPSO, PLSV e Flotel).</p>
-
-  <h2>Competências</h2>
-  <p>Musculação, Preparação Física, Avaliação Física, Condicionamento Físico, Qualidade de Vida, Saúde Ocupacional, Promoção de Saúde, Ergonomia, Prevenção de Lesões, Treinamento Personalizado, Atendimento Humanizado, Trabalho em Equipe, Comunicação, Planejamento, Organização, Foco em Resultados, Segurança no Trabalho, Almoxarifado Offshore, Gestão de Inventário, Logística Offshore.</p>
-
-  <h2>Cursos / Certificações</h2>
-  <ul>
-    <li>CBSP – Curso Básico de Segurança de Plataforma</li>
-    <li>CPSO – Curso de Primeiros Socorros Offshore</li>
-    <li>NR11 – Transporte, Movimentação, Armazenagem e Manuseio de Materiais</li>
-    <li>NR33 – Segurança e Saúde nos Trabalhos em Espaços Confinados</li>
-    <li>NR34 – Condições e Meio Ambiente de Trabalho na Indústria da Construção, Reparação e Desmonte Naval</li>
-    <li>NR35 – Trabalho em Altura</li>
-    <li>NR37 – Segurança e Saúde em Plataformas de Petróleo</li>
-  </ul>
-
-  <h2>Formação</h2>
-  <p>Pós-graduação em Nutrição (Universidade Estácio de Sá, em andamento, previsto 2028/2029); Licenciatura e Bacharelado em Educação Física (Universidade Estácio de Sá, 2008); Curso Técnico em Mecânica Industrial (CETEPS Rio das Ostras, 2010); Curso Avançado de Hardware &amp; Computadores (CEFET/RJ, 2004).</p>
-
-  <h2>Idiomas</h2>
-  <p>Português (Nativo); Inglês (Fluente)</p>
-
-  <h2>Informações Adicionais</h2>
-  <p>Vacinas atualizadas; Disponibilidade imediata; Disponibilidade para viagens e embarques (Nacional &amp; Internacional); Conhecimento avançado de informática – Pacote Office; CREF 000166-C/RJ; CFT 0005731755.</p>
-
-  <h2>Contato</h2>
-  <p>LinkedIn: https://www.linkedin.com/in/marceloviannaoffshorestorekeeper/ | WhatsApp: https://whatsform.com/OzMUJ5</p>
-</div>
-</noscript>
 </body>
 </html>
